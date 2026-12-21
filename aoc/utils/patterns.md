@@ -230,3 +230,10 @@ padx| `s#`havc`pbga`qoyq
 tknk| `s#`cntj`ebii`fwft`gyxo`havc`jptl`ktlj`padx`pbga`qoyq`ugml`xhth
 ugml| `s#`ebii`gyxo`jptl
 ```
+
+# Greatest common divisor and least common multiple
+
+```q
+gcd:{if[null x;'"domain"];$[x<0;.z.s[neg x;y];x=y;x;x>y;.z.s[y;x];x=0;y;.z.s[x;y mod x]]};
+lcm:{(x*y)div gcd[x;y]};
+```
